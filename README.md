@@ -204,16 +204,17 @@ flowchart TD
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SamyakAnand&bg_color=050816&color=67E8F9&line=0EA5E9&point=F8FAFC&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="Contribution activity" />
+<a href="https://github.com/SamyakAnand?tab=followers"><img src="https://img.shields.io/github/followers/SamyakAnand?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&color=0E7490" alt="GitHub followers" /></a>
+<a href="https://github.com/SamyakAnand?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-Explore%20all-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/SamyakAnand"><img src="https://img.shields.io/github/stars/SamyakAnand?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=STARS&color=0369A1" alt="GitHub stars" /></a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SamyakAnand&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamyakAnand&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=CBD5E1" alt="Most used languages" />
+<br/><br/>
 
 <img width="100%" src="https://streak-stats.demolab.com?user=SamyakAnand&theme=transparent&hide_border=true&ring=0EA5E9&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" alt="Contribution streak" />
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=SamyakAnand&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
-</a>
+<br/>
+
+<sub>For the full contribution calendar, GitHub's native activity graph is shown on the profile page.</sub>
 
 </div>
 
