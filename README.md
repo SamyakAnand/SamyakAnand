@@ -95,7 +95,7 @@ A document knowledge engine focused on retrieving relevant passages, preserving 
 
 An AI-assisted analytics workspace that connects natural-language requests with structured data exploration, deterministic computation and a modern application interface.
 
-**FastAPI** · **Next.js** · **PostgreSQL** · **pgvector** · **Redis**
+**FastAPI** · **Next.js** · **Pandas** · **SQLite** (local run store); PostgreSQL/pgvector and Redis are provisioned but not yet wired into the API
 
 [↗ Source code](https://github.com/SamyakAnand/NEXUS) · [↗ Live application](https://nexus-peach-six.vercel.app/)
 
